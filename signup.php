@@ -7,14 +7,14 @@ session_start();
     <meta charset="utf-8" />
     <meta http-equiv="x-ua-compatible" content="ie=edge" />
     <title>Register your account</title>
-    <meta name="author" content="Tourm" />
+    <meta name="author" content="Your Travel Guide Team" />
     <meta
       name="description"
-      content="Tourm - Travel & Tour Booking Agency HTML Template "
+      content="Your Travel Guide - A travel discovery web application for destinations across Pakistan"
     />
     <meta
       name="keywords"
-      content="Tourm - Travel & Tour Booking Agency HTML Template "
+      content="Your Travel Guide - A travel discovery web application for destinations across Pakistan"
     />
     <meta name="robots" content="INDEX,FOLLOW" />
 
@@ -105,7 +105,7 @@ session_start();
           <div class="th-widget-about">
             <div class="about-logo">
               <a href="index.php"
-                ><img src="assets/img/logo2.svg" alt="Tourm"
+                ><img src="assets/img/logo2.svg" alt="Your Travel Guide"
               /></a>
             </div>
             <p class="about-text">
@@ -201,13 +201,13 @@ session_start();
               </div>
               <div class="details">
                 <p>
-                  <a href="mailto:mailinfo00@tourm.com" class="info-box_link"
-                    >mailinfo00@tourm.com</a
+                  <a href="mailto:mailinfo00@yourtravelguide.com" class="info-box_link"
+                    >mailinfo00@yourtravelguide.com</a
                   >
                 </p>
                 <p>
-                  <a href="mailto:support24@tourm.com" class="info-box_link"
-                    >support24@tourm.com</a
+                  <a href="mailto:support24@yourtravelguide.com" class="info-box_link"
+                    >support24@yourtravelguide.com</a
                   >
                 </p>
               </div>
@@ -239,7 +239,7 @@ session_start();
         <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
         <div class="mobile-logo">
           <a href="index.php"
-            ><img src="assets/img/logo2.svg" alt="Tourm"
+            ><img src="assets/img/logo2.svg" alt="Your Travel Guide"
           /></a>
         </div>
         <div class="th-mobile-menu">
@@ -306,7 +306,7 @@ session_start();
               <div class="col-auto">
                 <div class="header-logo" style="padding:10px">
                   <a href=""
-                    ><img src="assets/img/logo.svg" alt="Tourm"
+                    ><img src="assets/img/logo.svg" alt="Your Travel Guide"
                   /></a>
                 </div>
               </div>
@@ -447,7 +447,7 @@ session_start();
                 <div class="th-widget-about">
                   <div class="about-logo">
                     <a href="index.php"
-                      ><img src="assets/img/footer-logo.png" alt="Tourm"
+                      ><img src="assets/img/footer-logo.png" alt="Your Travel Guide"
                     /></a>
                   </div>
                   <p class="about-text">

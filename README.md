@@ -5,7 +5,7 @@ destinations across Pakistan, filter places by city, type and activity, plan
 tours, and read travel experiences. It includes a complete admin panel for
 managing destinations and generating PDF reports.
 
-Built as my **Bachelor of Science in Computer Science (BSCS) Final Year
+Built as our **Bachelor of Science in Computer Science (BSCS) Final Year
 Project** at the University of the Punjab, Gujranwala Campus.
 
 ## ✨ Features
@@ -66,9 +66,7 @@ tour-planner.php tour-filters.php          Tour features
 ```
 
 ## 👩‍💻 Author
-**Shafaan Amir** — BSCS, University of the Punjab (Gujranwala Campus)
-
-## 📄 Note
-The visual UI is based on a third-party HTML template ("Tourm"); all backend
-application code — authentication, database layer, admin panel, PDF reporting,
-filtering and tour planning — was developed by the author.
+**Final Year Project** — Team of 3:
+- Shafaan Amir
+- Kanza Iftikhar
+- Areeba Nawaz
