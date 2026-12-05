@@ -70,7 +70,7 @@ tour-planner.php tour-filters.php          Tour features
 - Shafaan Amir
 - Kanza Iftikhar
 - Areeba Nawaz
-  BSCS, University of the Punjab (Gujranwala Campus)
+  
 
 ## 📄 Note
 The visual UI is based on a third-party HTML template ("Tourm"); all backend
