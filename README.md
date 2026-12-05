@@ -70,9 +70,3 @@ tour-planner.php tour-filters.php          Tour features
 - Shafaan Amir
 - Kanza Iftikhar
 - Areeba Nawaz
-  
-
-## 📄 Note
-The visual UI is based on a third-party HTML template ("Tourm"); all backend
-application code — authentication, database layer, admin panel, PDF reporting,
-filtering and tour planning — was developed by the team.
