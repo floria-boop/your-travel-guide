@@ -66,7 +66,11 @@ tour-planner.php tour-filters.php          Tour features
 ```
 
 ## 👩‍💻 Author
-**Shafaan Amir** — BSCS, University of the Punjab (Gujranwala Campus)
+**Final Year Project** — Team of 3:
+- Shafaan Amir
+- Kanza Iftikhar
+- Areeba Nawaz
+BSCS, University of the Punjab (Gujranwala Campus)
 
 ## 📄 Note
 The visual UI is based on a third-party HTML template ("Tourm"); all backend
