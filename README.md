@@ -68,5 +68,5 @@ tour-planner.php tour-filters.php          Tour features
 ## 👩‍💻 Author
 **Final Year Project** — Team of 3:
 - Shafaan Amir
-- Kanza Iftikhar
+- Kinza Iftikhar
 - Areeba Nawaz
